@@ -3,7 +3,7 @@ Hey there, name's Pipe. **Pixel Pusher** :triangular_ruler: by day, **Waveform W
 ![Banner](https://github.com/Pipe-Runner/Pipe-Runner/blob/master/assets/banner.png?raw=true)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-513%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-515%20hrs%2024%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -11,7 +11,7 @@ Hey there, name's Pipe. **Pixel Pusher** :triangular_ruler: by day, **Waveform W
 
 > 📦 739.7 kB Used in GitHub's Storage 
  > 
-> 🏆 1,960 Contributions in the Year 2026
+> 🏆 1,981 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -22,21 +22,21 @@ Hey there, name's Pipe. **Pixel Pusher** :triangular_ruler: by day, **Waveform W
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                8409 commits        █████░░░░░░░░░░░░░░░░░░░░   19.30 % 
-🌆 Daytime                12613 commits       ███████░░░░░░░░░░░░░░░░░░   28.95 % 
-🌃 Evening                13609 commits       ████████░░░░░░░░░░░░░░░░░   31.24 % 
-🌙 Night                  8936 commits        █████░░░░░░░░░░░░░░░░░░░░   20.51 % 
+🌞 Morning                8844 commits        █████░░░░░░░░░░░░░░░░░░░░   19.36 % 
+🌆 Daytime                13183 commits       ███████░░░░░░░░░░░░░░░░░░   28.86 % 
+🌃 Evening                14289 commits       ████████░░░░░░░░░░░░░░░░░   31.28 % 
+🌙 Night                  9369 commits        █████░░░░░░░░░░░░░░░░░░░░   20.51 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   7570 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.38 % 
-Tuesday                  3733 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
-Wednesday                6404 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
-Thursday                 4679 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
-Friday                   5191 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
-Saturday                 8984 commits        █████░░░░░░░░░░░░░░░░░░░░   20.62 % 
-Sunday                   7006 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
+Monday                   7934 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.37 % 
+Tuesday                  3875 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 % 
+Wednesday                6706 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.68 % 
+Thursday                 4953 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+Friday                   5420 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.86 % 
+Saturday                 9473 commits        █████░░░░░░░░░░░░░░░░░░░░   20.74 % 
+Sunday                   7324 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
 ```
 
 
@@ -46,19 +46,19 @@ Sunday                   7006 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Oslo
 
 💬 Programming Languages: 
-TSX                      5 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   37.07 % 
-Typescript               3 hrs 53 mins       ███████░░░░░░░░░░░░░░░░░░   27.06 % 
-Markdown                 3 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   24.45 % 
-Javascript               0 hrs 30 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
-SCSS                     0 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
+TSX                      5 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   37.52 % 
+Typescript               3 hrs 51 mins       ███████░░░░░░░░░░░░░░░░░░   27.34 % 
+Markdown                 3 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   24.25 % 
+Javascript               0 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
+YAML                     0 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
 
 🔥 Editors: 
-Claude                   12 hrs 33 mins      ██████████████████████░░░   87.48 % 
-Vscode                   1 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
-Github-copilot-cli       0 hrs 10 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+Claude                   12 hrs 26 mins      ██████████████████████░░░   88.40 % 
+Vscode                   1 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
+Github-copilot-cli       0 hrs 10 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
 
 💻 Operating System: 
-Macos                    14 hrs 21 mins      █████████████████████████   100.00 % 
+Macos                    14 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -80,5 +80,5 @@ HTML                     4 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 00:30:00 UTC
+ Last Updated on 20/12/2026 00:33:57 UTC
 <!--END_SECTION:waka-->
