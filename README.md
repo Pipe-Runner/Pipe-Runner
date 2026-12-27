@@ -3,7 +3,7 @@ Hey there, name's Pipe. **Pixel Pusher** :triangular_ruler: by day, **Waveform W
 ![Banner](https://github.com/Pipe-Runner/Pipe-Runner/blob/master/assets/banner.png?raw=true)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-525%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-525%20hrs%2016%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -11,7 +11,7 @@ Hey there, name's Pipe. **Pixel Pusher** :triangular_ruler: by day, **Waveform W
 
 > 📦 739.7 kB Used in GitHub's Storage 
  > 
-> 🏆 2,139 Contributions in the Year 2026
+> 🏆 2,141 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -46,18 +46,18 @@ Sunday                   9373 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Oslo
 
 💬 Programming Languages: 
-TSX                      5 hrs 42 mins       ████████████░░░░░░░░░░░░░   48.76 % 
-Typescript               2 hrs 34 mins       █████░░░░░░░░░░░░░░░░░░░░   21.92 % 
-Markdown                 1 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.86 % 
-Python                   1 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
-Bash                     0 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
+TSX                      4 hrs 23 mins       ███████████░░░░░░░░░░░░░░   44.93 % 
+Typescript               2 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   22.71 % 
+Python                   1 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.98 % 
+Markdown                 1 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.98 % 
+Bash                     0 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
 
 🔥 Editors: 
-Claude                   9 hrs 22 mins       ████████████████████░░░░░   80.02 % 
-Vscode                   2 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   19.98 % 
+Claude                   7 hrs 43 mins       ████████████████████░░░░░   79.15 % 
+Vscode                   2 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
 
 💻 Operating System: 
-Macos                    11 hrs 43 mins      █████████████████████████   100.00 % 
+Macos                    9 hrs 45 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -79,5 +79,5 @@ HTML                     4 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 00:32:45 UTC
+ Last Updated on 27/12/2026 00:34:01 UTC
 <!--END_SECTION:waka-->
