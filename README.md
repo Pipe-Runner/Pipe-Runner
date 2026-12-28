@@ -11,7 +11,7 @@ Hey there, name's Pipe. **Pixel Pusher** :triangular_ruler: by day, **Waveform W
 
 > 📦 739.7 kB Used in GitHub's Storage 
  > 
-> 🏆 2,141 Contributions in the Year 2026
+> 🏆 2,145 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -22,21 +22,21 @@ Hey there, name's Pipe. **Pixel Pusher** :triangular_ruler: by day, **Waveform W
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                11134 commits       █████░░░░░░░░░░░░░░░░░░░░   19.51 % 
-🌆 Daytime                16249 commits       ███████░░░░░░░░░░░░░░░░░░   28.47 % 
-🌃 Evening                17921 commits       ████████░░░░░░░░░░░░░░░░░   31.40 % 
-🌙 Night                  11767 commits       █████░░░░░░░░░░░░░░░░░░░░   20.62 % 
+🌞 Morning                11174 commits       █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
+🌆 Daytime                16299 commits       ███████░░░░░░░░░░░░░░░░░░   28.47 % 
+🌃 Evening                17975 commits       ████████░░░░░░░░░░░░░░░░░   31.40 % 
+🌙 Night                  11797 commits       █████░░░░░░░░░░░░░░░░░░░░   20.61 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   9979 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
-Tuesday                  4669 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.18 % 
-Wednesday                8279 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
-Thursday                 6374 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.17 % 
-Friday                   6639 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
-Saturday                 11758 commits       █████░░░░░░░░░░░░░░░░░░░░   20.60 % 
-Sunday                   9373 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
+Monday                   9999 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
+Tuesday                  4697 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.21 % 
+Wednesday                8289 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.48 % 
+Thursday                 6380 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+Friday                   6693 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
+Saturday                 11778 commits       █████░░░░░░░░░░░░░░░░░░░░   20.57 % 
+Sunday                   9409 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.44 % 
 ```
 
 
@@ -46,18 +46,18 @@ Sunday                   9373 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Oslo
 
 💬 Programming Languages: 
-TSX                      4 hrs 23 mins       ███████████░░░░░░░░░░░░░░   44.93 % 
-Typescript               2 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   22.71 % 
-Python                   1 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.98 % 
-Markdown                 1 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.98 % 
-Bash                     0 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
+TSX                      2 hrs 23 mins       ███████████░░░░░░░░░░░░░░   44.70 % 
+Typescript               1 hrs 6 mins        █████░░░░░░░░░░░░░░░░░░░░   20.73 % 
+Markdown                 0 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
+Python                   0 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.86 % 
+CSS                      0 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
 
 🔥 Editors: 
-Claude                   7 hrs 43 mins       ████████████████████░░░░░   79.15 % 
-Vscode                   2 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
+Claude                   4 hrs 23 mins       ████████████████████░░░░░   81.94 % 
+Vscode                   0 hrs 58 mins       █████░░░░░░░░░░░░░░░░░░░░   18.06 % 
 
 💻 Operating System: 
-Macos                    9 hrs 45 mins       █████████████████████████   100.00 % 
+Macos                    5 hrs 21 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -79,5 +79,5 @@ HTML                     4 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 00:34:01 UTC
+ Last Updated on 28/12/2026 00:38:10 UTC
 <!--END_SECTION:waka-->
